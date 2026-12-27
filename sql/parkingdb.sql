@@ -57,7 +57,7 @@ INSERT INTO sys_user (username, password, real_name, role) VALUES
 ('houyj',  '123456', '侯宇建', '管理员'),
 ('leijj',  '123456', '雷静静', '操作员'),
 ('fuln',   '123456', '付拎娜', '操作员'),
-('zhujj',  '123456', '朱嘉俊', '操作员'),
+('zhujj',  '123456', '朱嘉骏', '操作员'),
 ('zhuhp',  '123456', '朱海鹏', '操作员');
 
 INSERT INTO parking_space (space_no, area, space_type, status) VALUES
