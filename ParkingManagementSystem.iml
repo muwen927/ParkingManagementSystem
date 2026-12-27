@@ -11,7 +11,7 @@
     </content>
     <orderEntry type="jdk" jdkName="19" jdkType="JavaSDK" />
     <orderEntry type="sourceFolder" forTests="false" />
-    <orderEntry type="library" scope="PROVIDED" name="mysql-connector-j-8.0.33" level="project" />
-    <orderEntry type="library" scope="PROVIDED" name="junit-platform-console-standalone-1.8.1" level="project" />
+    <orderEntry type="library" name="mysql-connector-j-8.0.33" level="project" />
+    <orderEntry type="library" name="junit-platform-console-standalone-1.8.1" level="project" />
   </component>
 </module>
