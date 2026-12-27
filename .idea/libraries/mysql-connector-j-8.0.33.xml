@@ -1,0 +1,8 @@
+<component name="library">
+  <name>mysql-connector-j-8.0.33</name>
+  <CLASSES>
+    <root url="jar://$PROJECT_DIR$/lib/mysql-connector-j-8.0.33.jar!/" />
+  </CLASSES>
+  <JAVADOC />
+  <SOURCES />
+</component>
